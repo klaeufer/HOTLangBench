@@ -82,7 +82,7 @@ We ran the benchmarks on a compute server with two AMD EPYC 9354 32-core process
 | cpp      | 0:03:15   |
 | go       | 0:03:26   |
 | swift    | 0:05:18   |
-| lean.    | 0:08:47   |
+| lean     | 0:08:47   |
 | kotlin   | 0:11:03   |
 | scala    | 0:13:00   |
 | haskell  | 0:28:13   |
